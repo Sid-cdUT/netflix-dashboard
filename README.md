@@ -151,7 +151,6 @@ Streamlit and Plotly provide the interactive analytics interface.
   customer records.
 - Findings are descriptive and exploratory.
 - Observed associations do not establish causation or demonstrate predictive accuracy for churn.
-  churn prediction performance.
 - Business recommendations require controlled experiments and
   real-world validation before implementation.
 
