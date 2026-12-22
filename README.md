@@ -17,6 +17,28 @@ customer engagement and retention.
 The dashboard transforms raw data into interactive visualizations,
 performance indicators, and actionable business recommendations.
 
+## Dashboard Preview
+
+### Dashboard Overview
+
+![Dashboard Overview](screenshots/dashboard-overview.png)
+
+Interactive KPIs, filtering controls, and artwork performance visualizations.
+
+### Churn Analysis
+
+![Churn Analysis](screenshots/churn-analysis.png)
+
+Exploratory analysis of click-through rates and subscriber retention patterns.
+
+### Audience Segment Analysis
+
+![Audience Segment Analysis](screenshots/segment-analysis.png)
+
+Segment-specific filtering and artwork performance comparisons.
+
+*All visualizations use synthetic data from an academic team project.*
+
 ## Features
 
 - Five interactive analytical sections
@@ -50,37 +72,68 @@ performance indicators, and actionable business recommendations.
 
 ## Repository Structure
 
-    netflix-dashboard/
-    ├── app.py
-    ├── netflix_artwork_personalization_data.csv
-    ├── requirements.txt
-    └── README.md
+```text
+netflix-dashboard/
+├── app.py
+├── netflix_artwork_personalization_data.csv
+├── requirements.txt
+├── .gitignore
+├── screenshots/
+│   ├── dashboard-overview.png
+│   ├── churn-analysis.png
+│   └── segment-analysis.png
+└── README.md
+```
 
 ## Getting Started
 
-Clone the repository:
+### Prerequisites
+
+- Python 3.12 (tested with Python 3.12.10)
+- Git
+
+### Clone the Repository
 
 ```bash
 git clone https://github.com/Sid-cdUT/netflix-dashboard.git
 cd netflix-dashboard
 ```
 
-Install dependencies:
+### Create a Virtual Environment
+
+```bash
+python -m venv .venv
+```
+
+Activate the environment on Windows (PowerShell):
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+On macOS or Linux:
+
+```bash
+source .venv/bin/activate
+```
+
+### Install Dependencies
 
 ```bash
 python -m pip install -r requirements.txt
 ```
 
-Launch the dashboard:
+### Launch the Dashboard
 
 ```bash
 python -m streamlit run app.py
 ```
 
-Open the local URL displayed in the terminal.
+Open the local URL displayed in the terminal, typically
+http://localhost:8501.
 
-The dashboard is designed to run locally. A publicly hosted
-demo is not currently provided.
+The application was tested locally on Windows using Python 3.12.10.
+A publicly hosted demo is not currently provided.
 
 ## Dataset and Methodology
 
